@@ -8,3 +8,7 @@ npm run dev
 ```
 
 production build `npm run build`。
+
+## preview
+
+https://shunsuke6.github.io/sheep-2027/
