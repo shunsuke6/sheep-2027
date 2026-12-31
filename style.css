@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fff2dc;
+  color: #b53827;
+  text-align: center;
+  font-family: 'Hiragino Maru Gothic ProN', 'Noto Sans CJK JP', sans-serif;
+}
+main {
+  height: 100svh;
+  min-height: 480px;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse, #fffaf0, transparent 79%);
+  --unit: min(1svh, 1.54vw);
+}
+header {
+  display: flex;
+  align-items: center;
+  padding: 3.6vh 4vw;
+  position: relative;
+  z-index: 3;
+}
+b {
+  font: bold 23px serif;
+  border: 2px solid;
+  border-radius: 9px;
+  padding: 1px 5px;
+  transform: rotate(-7deg);
+}
+h1,
+h2,
+p {
+  position: absolute;
+  width: 100%;
+  margin: 0;
+}
+h1 {
+  font:
+    600 calc(16 * var(--unit)) / 1 Fredoka,
+    sans-serif;
+  letter-spacing: -0.035em;
+  color: #e64634;
+  top: 6.5%;
+  padding-right: 0.035em;
+}
+h2 {
+  top: 4%;
+  font:
+    600 calc(2.25 * var(--unit)) Fredoka,
+    sans-serif;
+  letter-spacing: 0.31em;
+}
+canvas {
+  position: absolute;
+  left: 50%;
+  top: 54%;
+  transform: translate(-50%, -50%);
+  width: min(100%, 86svh);
+  height: calc(72 * var(--unit));
+  touch-action: none;
+  cursor: grab;
+}
+canvas:active {
+  cursor: grabbing;
+}
+p {
+  top: calc(54% + 31 * var(--unit));
+  font-size: calc(2.55 * var(--unit));
+  letter-spacing: 0.14em;
+  font-weight: bold;
+}
+small {
+  display: block;
+  font-size: 56%;
+  color: #965742;
+  margin-top: 1em;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+#art {
+  position: absolute;
+  left: 50%;
+  top: 51%;
+  transform: translate(-50%, -50%);
+  width: min(133svh, 106vw);
+  overflow: visible;
+}
+@media (max-aspect-ratio: 3 / 4) {
+  h1 {
+    top: 9%;
+    font-size: min(22vw, 16svh);
+  }
+  h2 {
+    top: 6%;
+  }
+  p {
+    top: 85%;
+    font-size: min(4vw, 2.55svh);
+  }
+  #art {
+    width: 135vw;
+  }
+  canvas {
+    top: 53%;
+  }
+}
